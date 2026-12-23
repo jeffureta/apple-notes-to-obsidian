@@ -40,3 +40,10 @@ python3 -m venv .venv
 ```bash
 .venv/bin/pytest
 ```
+
+<!-- kat:coffee:start -->
+### ☕ Buy Me a Coffee
+
+- [Stripe](https://buy.stripe.com/fZu5kD4IrgmI6ss2Jt0Ba00)
+- [PayPal](https://paypal.me/jeffureta)
+<!-- kat:coffee:end -->
